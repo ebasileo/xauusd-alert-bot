@@ -1,6 +1,6 @@
 {
-  "zone_high": null,
-  "zone_low": null,
-  "zone_active": false,
+  "zone_high": 3598.8052,
+  "zone_low": 3585.97548,
+  "zone_active": true,
   "alerted_this_zone": false
 }
